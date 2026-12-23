@@ -11,4 +11,4 @@ jobs:
     with:
       version: "2.8.4"
       platform: "esp32s2"
-      pio_env: "nugget_s2_lora"
+      pio_env: "nugget-s2-lora"
